@@ -1,0 +1,637 @@
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    height: 70px;
+    background-color: #000;
+}
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+nav {
+    width: 50%;
+}
+
+.list-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 90%;
+}
+
+.list-item {
+    list-style: none;
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 13px;
+   
+}
+
+.list-item:hover {
+    cursor: pointer;
+    border-bottom: 1px solid #fff;
+    font-weight: 600;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.card-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 230px;
+    height: 50px;
+    border-radius: 10px;
+    /* background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%); */
+
+}
+
+.card-icons .cards-icon-1, .cards-icon-2, .cards-icon-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+.card-icons .cards-icon-1 {
+    background-color: #e6005c;
+
+}
+
+.card-icons .cards-icon-2 {
+    background-color: #1aff1a;
+
+}
+
+.card-icons .cards-icon-3 {
+    background-color: #ffff00;
+
+}
+
+.card-icons .cards-icon-1 i, .cards-icon-2 i, .cards-icon-3 i {
+    color: #fff;
+    font-size: 15px;
+     cursor: pointer;
+} 
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 170px;
+    height: 40px;
+    background-color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn i {
+    margin-right: 10px;
+    color: #000;
+}
+
+.btn .text-information {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    color: #000;
+}
+
+.container-section-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+    background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+border-bottom: 1px solid #bfbfbf;
+}
+
+.content-section-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px;
+}
+
+.card-information {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+   
+}
+
+/* .card-information .image-logo-project {
+    width: 350px;
+    height: 300px;
+    margin-bottom: 20px;
+} */
+
+.card-information .title-project {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 35px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #fff;
+}
+
+.card-information .text-information-1 {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.card-information .btn-learn-more  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-learn-more .text-information-2 {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    color: #fff;
+}
+
+.btn-learn-more i {
+    margin-left: 12px;
+    color: #fff;
+}
+
+.image-section {
+    width: 450px;
+}
+
+.container-section-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-section-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-section-2 .image-project {
+    width: 500px;
+    height: 400px;
+}
+
+.card-information-project {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 500px;
+    height: 500px;
+
+}
+
+.card-information-project .title-information-project {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #000;
+    border-bottom: 1px solid #000;
+}
+
+.card-information-project .text-information-project {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #000;
+    text-align: center;
+}
+
+.card-information-project .btn-read-more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+}
+
+.btn-read-more:hover {
+    cursor: pointer;
+}
+
+.btn-read-more .text-information-3 {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    color: #fff;
+    text-transform: uppercase;
+}
+.btn-read-more i {
+    margin-left: 12px;
+    color: #fff;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 50px;
+}
+
+
+.content-main .cards-products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: #fff;
+    border: 1px solid #bfbfbf;
+    border-radius: 5px;
+}
+
+.cards-products .card-text-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 270px;
+    height: 100px;
+    border: none;
+    margin-bottom: 45px;
+    border-radius: 5px;
+    background-color: #ff0066;
+}
+.cards-products .card-text-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 270px;
+    height: 100px;
+    border: none;
+    margin-bottom: 45px;
+    border-radius: 5px;
+    background-color: #ffff1a;
+}
+
+.cards-products .card-text-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 270px;
+    height: 100px;
+    border: none;
+    margin-bottom: 45px;
+    border-radius: 5px;
+    background-color: #0066ff;
+}
+
+.card-text-1 .text-product, .card-text-2 .text-product, .card-text-3 .text-product {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.card-text-1 .text-value, .card-text-2 .text-value, .card-text-3 .text-value {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 25px;
+    color: #fff;
+}
+
+.card-text-1 .text-month, .card-text-2 .text-month, .card-text-3 .text-month {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    color: #fff;
+}
+
+.card-value {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cards-porducts .list-product {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.list-product .item-times, .item-ckeck, .item-check {
+    margin: 10px;
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    text-align: center;
+    color: #000;
+    list-style: none;
+    cursor: pointer;
+}
+
+.list-product .item-times i {
+    color: red;
+}
+
+.list-product .item-ckeck i, .item-check i {
+    color: green;
+}
+
+.list-product i {
+    margin-right: 10px;
+}
+
+.btn-select-plan {
+    width: 180px;
+    height: 40px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.card-description {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 100px;
+    border: 1px solid #bfbfbf;
+    border-radius: 5px;
+    background: #000;
+}
+
+.card-description .text-description {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 15px;
+    color: #fff;
+}
+
+.card-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 400px;
+    height: 400px;
+    border: 1px solid #bfbfbf;
+}
+
+.card-form .logo-information {
+    width: 200px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.card-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    border: 1px solid #bfbfbf;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+.card-input .inputs {
+    width: 300px;
+    height: 40px;
+    border: none;
+    padding-left: 15px;
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.inputs::placeholder {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    color: #000;
+}
+
+.card-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.card-socials .text-socials {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    color: #000;
+    text-align: center;
+}
+.icon-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 250px;
+}
+
+.cards-socials-1, .cards-socials-2, .cards-socials-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.cards-socials-1 i, .cards-socials-2 i, .cards-socials-3 i {
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.cards-socials-1 {
+    background-color: #0066ff;
+}
+
+.cards-socials-2 {
+    background-color: #f00;
+}
+
+.cards-socials-3 {
+    background-color: #000;
+}
+
+.btn-confirm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    width: 200px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    background-color: #000;
+    margin-top: 50px;
+}
+
+.content-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+hr {
+    width: 90%;
+    border: 0.5px solid #fff;
+    margin-top: 20px;
+}
+
+.footer-description {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    color: #fff;
+    margin-top: 30px;
+    text-align: center;
+    width: 80%;
+}
+
+.footer-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.footer-item {
+    list-style: none;
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 13px;
+    color: #fff;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.card-socials-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 300px;
+    margin-top: 30px;
+}
+
+.card-socials-footer i {
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.card-copy-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 55px;
+    margin-top: 50px;background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+
+
+}
+
+.card-copy-right .text-copy-right {
+    font-family: "Stack Sans Text", sans-serif;
+    font-size: 12px;
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

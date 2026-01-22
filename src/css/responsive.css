@@ -1,0 +1,149 @@
+* --- RESPONSIVIDADE GLOBAL --- */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- HEADER RESPONSIVO --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    nav {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .list-navigation {
+        flex-direction: column;
+        margin-left: 20px;
+        gap: 15px;
+    }
+
+    .card-icons {
+        margin-top: 15px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .btn {
+        width: 90%;
+        margin-top: 20px;
+    }
+}
+
+/* --- SECTION 1 RESPONSIVO --- */
+@media (max-width: 850px) {
+    .content-section-1 {
+        flex-direction: column;
+        text-align: center;
+        margin: 20px;
+    }
+
+    .card-information {
+        width: 90%;
+    }
+
+    .image-section {
+        width: 80%;
+        margin-top: 20px;
+    }
+}
+
+/* --- SECTION 2 RESPONSIVO --- */
+@media (max-width: 850px) {
+    .content-section-2 {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .content-section-2 .image-project {
+        width: 80%;
+        height: auto;
+    }
+
+    .card-information-project {
+        width: 90%;
+    }
+}
+
+/* --- CARDS PRINCIPAIS (PLANOS) --- */
+@media (max-width: 900px) {
+    .content-main {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .cards-products {
+        width: 90%;
+        height: auto;
+        padding-bottom: 20px;
+    }
+}
+
+/* --- FORMULÁRIO --- */
+@media (max-width: 800px) {
+    .content-form {
+        flex-direction: column;
+    }
+
+    .card-description,
+    .card-form {
+        width: 90%;
+    }
+
+    .card-input {
+        width: 90%;
+    }
+}
+
+/* --- FOOTER --- */
+@media (max-width: 768px) {
+    .footer-navigation {
+        align-items: center;
+        gap: 15px;
+        margin-top:50px;
+    }
+
+    .card-socials-footer {
+        width: 80%;
+        justify-content: space-evenly;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    /* Deixa o header em coluna */
+    header {
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    /* Esconde o menu normal */
+    nav {
+        display: none;
+        width: 100%;
+    }
+
+    /* Botão do menu aparece */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Menu vertical ao abrir */
+    nav.active {
+        display: block;
+        margin-top: 15px;
+    }
+
+    .list-navigation {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+}
